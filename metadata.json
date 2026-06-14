@@ -1,0 +1,6 @@
+{
+  "name": "PromptToMe",
+  "description": "An interactive prompt wizard and UX builder for static websites to generate high-fidelity development prompts, instructions.md, style.css, and script.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
